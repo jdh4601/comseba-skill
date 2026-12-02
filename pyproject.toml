@@ -1,0 +1,6 @@
+[tool.pytest.ini_options]
+testpaths = ["tests", "codex/skills/comseba-report/tests"]
+addopts = "--import-mode=importlib"
+
+[tool.ruff]
+line-length = 110

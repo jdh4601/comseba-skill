@@ -1,0 +1,1 @@
+-r codex/skills/comseba-report/requirements-dev.txt
